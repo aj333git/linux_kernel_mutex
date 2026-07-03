@@ -1,0 +1,12 @@
+shared device state protected by a mutex while multiple execution contexts access it.The natural next steps are spinlocks, reader-writer locks, completions, semaphores, and wait queues, which together form the core synchronization toolkit used throughout the Linux kernel.
+
+
+spinlocks
+
+reader-writer locks
+
+completions
+
+semaphores
+
+wait queues
